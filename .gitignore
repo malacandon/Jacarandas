@@ -1,6 +1,11 @@
-.Rproj.user
 .Rhistory
 .RData
+.Rproj.user/
+.env
+secrets.R
+tokens.R
+rsconnect/
+.Rproj.user
 .httr-oauth
 .DS_Store
 .quarto
